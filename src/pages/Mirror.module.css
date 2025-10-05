@@ -1,0 +1,21 @@
+.bg {
+  background-color: #e3e7ff;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+}
+
+.scrollArea {
+  max-width: 600px;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.content {
+  font-size: 18px;
+  line-height: 1.7;
+  padding: 8px;
+  white-space: pre-wrap;
+}
